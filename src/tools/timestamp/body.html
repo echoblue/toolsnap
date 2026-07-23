@@ -1,0 +1,71 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>时间戳 → 日期</h2>
+    <div class="toolbar">
+      <button class="primary" id="tsToDateBtn">转换</button>
+      <button id="nowTsBtn">填入当前</button>
+      <button id="clearTsBtn">清空</button>
+      <button id="copyTsResultBtn">复制结果</button>
+    </div>
+    <div class="subtoolbar">
+      <label>单位
+        <select id="tsUnit">
+          <option value="auto">自动识别</option>
+          <option value="s">秒</option>
+          <option value="ms">毫秒</option>
+        </select>
+      </label>
+      <label>时区
+        <select id="tzSelect">
+          <option value="local">本地时区</option>
+          <option value="utc">UTC</option>
+        </select>
+      </label>
+    </div>
+    <div class="editor compact">
+      <input type="text" id="tsInput" class="field-input" spellcheck="false" placeholder="例如 1710000000 或 1710000000000" autocomplete="off" />
+    </div>
+    <pre id="tsOutput" class="viewer boxed">转换结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="statusline">
+        <span id="tsState" class="status warn">等待输入时间戳</span>
+        <span id="copyState" class="status">未复制</span>
+      </div>
+      <div id="tsError" class="errorbox"></div>
+      <div class="hint">10 位通常为秒，13 位通常为毫秒。支持小数秒（如 1710000000.5）。</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>日期 → 时间戳</h2>
+    <div class="toolbar">
+      <button class="primary" id="dateToTsBtn">转换</button>
+      <button id="nowDateBtn">填入当前</button>
+      <button id="clearDateBtn">清空</button>
+      <button id="copyDateResultBtn">复制结果</button>
+    </div>
+    <div class="subtoolbar">
+      <span class="hint">使用下方日期选择或文本输入</span>
+    </div>
+    <div class="editor compact">
+      <div class="field-row two">
+        <input type="datetime-local" id="dateInput" step="1" />
+        <input type="text" id="dateTextInput" class="field-input" placeholder="YYYY-MM-DD HH:mm:ss" autocomplete="off" />
+      </div>
+    </div>
+    <pre id="dateOutput" class="viewer boxed">转换结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="statusline">
+        <span id="dateState" class="status warn">等待输入日期</span>
+      </div>
+      <div id="dateError" class="errorbox"></div>
+      <div class="stats">
+        <div class="stat"><div class="label">当前秒</div><div class="value" id="liveSec">-</div></div>
+        <div class="stat"><div class="label">当前毫秒</div><div class="value" id="liveMs">-</div></div>
+        <div class="stat"><div class="label">本地时间</div><div class="value" id="liveLocal">-</div></div>
+        <div class="stat"><div class="label">UTC</div><div class="value" id="liveUtc">-</div></div>
+      </div>
+      <div class="hint">右侧实时时钟每秒刷新。日期按所选时区解释（本地或 UTC）。</div>
+    </div>
+  </section>
+</div>

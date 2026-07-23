@@ -1,0 +1,49 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>输入</h2>
+    <div class="toolbar">
+      <button class="primary" id="encodeBtn">编码</button>
+      <button id="decodeBtn">解码</button>
+      <button id="swapBtn">交换</button>
+      <button id="sampleBtn">示例</button>
+      <button id="clearBtn">清空</button>
+      <button id="copyInputBtn">复制输入</button>
+    </div>
+    <div class="subtoolbar">
+      <label><input type="checkbox" id="urlSafeToggle" /> URL Safe</label>
+      <label><input type="checkbox" id="wrapToggle" checked /> 长行换行</label>
+    </div>
+    <div class="editor">
+      <textarea id="input" spellcheck="false" placeholder="输入要编码的文本，或粘贴 Base64 字符串进行解码。"></textarea>
+    </div>
+    <div class="panel-footer">
+      <div class="statusline">
+        <span id="parseState" class="status warn">等待输入</span>
+        <span id="copyState" class="status">未复制</span>
+      </div>
+      <div class="hint">快捷键：Ctrl/⌘ + Enter 编码，Ctrl/⌘ + Shift + Enter 解码。所有处理都在浏览器本地完成。</div>
+      <div id="errorBox" class="errorbox"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>输出</h2>
+    <div class="toolbar">
+      <button class="primary" id="copyOutputBtn">复制结果</button>
+      <button id="downloadBtn">下载</button>
+    </div>
+    <div class="subtoolbar">
+      <span class="hint">结果会随编码/解码即时更新</span>
+    </div>
+    <pre id="output" class="viewer">编码或解码结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="stats">
+        <div class="stat"><div class="label">模式</div><div class="value" id="modeStat">-</div></div>
+        <div class="stat"><div class="label">输入字符</div><div class="value" id="inStat">-</div></div>
+        <div class="stat"><div class="label">输出字符</div><div class="value" id="outStat">-</div></div>
+        <div class="stat"><div class="label">字节数</div><div class="value" id="byteStat">-</div></div>
+      </div>
+      <div class="hint">支持标准 Base64 与 URL Safe（-/_，可选填充）。解码失败时会显示明确错误。</div>
+    </div>
+  </section>
+</div>

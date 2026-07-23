@@ -1,0 +1,66 @@
+<div class="tool-layout">
+  <section class="panel">
+    <h2>输入</h2>
+    <div class="toolbar">
+      <button class="primary" id="formatBtn">格式化</button>
+      <button id="minifyBtn">压缩</button>
+      <button id="sampleBtn">示例</button>
+      <button id="clearBtn">清空</button>
+      <button id="copyInputBtn">复制输入</button>
+      <button id="downloadBtn">下载</button>
+    </div>
+    <div class="subtoolbar">
+      <label>缩进
+        <select id="indentSelect">
+          <option value="2">2 空格</option>
+          <option value="4">4 空格</option>
+          <option value="tab">Tab</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="sortKeysToggle" /> 键排序</label>
+      <label><input type="checkbox" id="wrapToggle" checked /> 长行换行</label>
+    </div>
+    <div class="editor">
+      <textarea id="input" spellcheck="false" placeholder="在这里粘贴 JSON，支持对象、数组、字符串、数字、布尔值和 null。"></textarea>
+    </div>
+    <div class="panel-footer">
+      <div class="statusline">
+        <span id="parseState" class="status warn">等待输入 JSON</span>
+        <span id="copyState" class="status">未复制</span>
+      </div>
+      <div class="hint">快捷键：Ctrl/⌘ + Enter 格式化，Ctrl/⌘ + Shift + Enter 压缩。</div>
+      <div id="errorBox" class="errorbox"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>输出</h2>
+    <div class="toolbar">
+      <button class="primary" id="copyOutputBtn">复制结果</button>
+      <button id="expandBtn">展开树</button>
+      <button id="collapseBtn">折叠树</button>
+    </div>
+    <pre id="output" class="viewer">格式化结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="stats">
+        <div class="stat"><div class="label">类型</div><div class="value" id="typeStat">-</div></div>
+        <div class="stat"><div class="label">层级</div><div class="value" id="depthStat">-</div></div>
+        <div class="stat"><div class="label">节点</div><div class="value" id="nodeStat">-</div></div>
+        <div class="stat"><div class="label">字符</div><div class="value" id="charStat">-</div></div>
+      </div>
+      <div class="hint">右侧输出会随着输入自动刷新。格式化失败时会显示明确错误。</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>树形预览</h2>
+    <div class="toolbar">
+      <button id="expandAllBtn">全部展开</button>
+      <button id="collapseAllBtn">全部折叠</button>
+    </div>
+    <div id="tree" class="tree"></div>
+    <div class="panel-footer">
+      <div class="hint">这个视图更适合扫结构、查字段、看数组层级。</div>
+    </div>
+  </section>
+</div>

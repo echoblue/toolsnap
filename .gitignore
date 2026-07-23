@@ -1,0 +1,18 @@
+# Build output
+dist/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime/log/temp
+*.log
+/tmp/
+
+# Local secrets
+.env
+.env.*
+!.env.example
