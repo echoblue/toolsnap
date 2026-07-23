@@ -19,6 +19,8 @@ DATA = ROOT / 'data'
 DIST = ROOT / 'dist'
 SITE = 'https://toolsnap.vip'
 ICP = '湘ICP备2026029559号'
+UMAMI_URL = 'https://stats.toolsnap.vip/script.js'
+UMAMI_WEBSITE_ID = '2c79204c-b3fb-4457-98f5-f490360807a1'
 
 
 def read(path):
@@ -69,6 +71,7 @@ def head(title, description, keywords, canonical, schema_type='website'):
   <link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg" />
   <link rel="apple-touch-icon" href="/assets/logo-180.png" />
   <link rel="stylesheet" href="/assets/styles.css" />
+  <script defer src="{UMAMI_URL}" data-website-id="{UMAMI_WEBSITE_ID}"></script>
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(',', ':'))}</script>'''
 
 
