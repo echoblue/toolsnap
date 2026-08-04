@@ -19,6 +19,8 @@ DATA = ROOT / 'data'
 DIST = ROOT / 'dist'
 SITE = 'https://toolsnap.vip'
 ICP = '湘ICP备2026029559号'
+MPS_RECORD = '湘公网安备43010402002956号'
+MPS_RECORD_URL = 'https://beian.mps.gov.cn/#/query/webSearch?code=43010402002956'
 UMAMI_URL = 'https://stats.toolsnap.vip/script.js'
 UMAMI_WEBSITE_ID = '2c79204c-b3fb-4457-98f5-f490360807a1'
 
@@ -77,8 +79,13 @@ def head(title, description, keywords, canonical, schema_type='website'):
 
 def footer():
     return f'''<footer class="site-footer">
-      <div>© Toolsnap · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">{ICP}</a></div>
-      <div>网安备案正在办理中，完成后再补充公示信息</div>
+      <div class="footer-records">
+        <span>© Toolsnap · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">{ICP}</a></span>
+        <a class="mps-record" href="{MPS_RECORD_URL}" target="_blank" rel="noreferrer">
+          <img src="/assets/beian.png" alt="公安备案图标" width="18" height="20" />
+          <span>{MPS_RECORD}</span>
+        </a>
+      </div>
     </footer>'''
 
 
