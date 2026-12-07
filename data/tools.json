@@ -40,5 +40,61 @@
     "seoKeywords": "时间戳,Unix时间戳,日期转换,毫秒时间戳,在线时间戳工具,Toolsnap",
     "icon": "T",
     "enabled": true
+  },
+  {
+    "slug": "url-encode",
+    "title": "URL 编码解码",
+    "shortTitle": "URL 编码",
+    "category": "编码转换",
+    "status": "已上线",
+    "keywords": "url 编码 解码 encode decode query 参数 percent URI",
+    "description": "URL、查询参数和表单文本的编码解码，支持组件模式与复制下载。所有处理都在浏览器本地完成。",
+    "seoTitle": "URL 编码解码在线工具 - Toolsnap",
+    "seoDescription": "Toolsnap URL 编码解码工具支持完整 URL、查询参数和表单文本的编码与解码，可切换组件模式。数据仅在浏览器本地处理。",
+    "seoKeywords": "URL编码,URL解码,URI编码,URI解码,查询参数编码,在线URL工具,Toolsnap",
+    "icon": "%",
+    "enabled": true
+  },
+  {
+    "slug": "uuid",
+    "title": "UUID 生成器",
+    "shortTitle": "UUID",
+    "category": "开发工具",
+    "status": "已上线",
+    "keywords": "uuid guid uuid v4 生成器 唯一标识符",
+    "description": "批量生成 UUID v4，支持大小写、连字符和复制下载。所有生成都在浏览器本地完成。",
+    "seoTitle": "UUID 在线生成器（UUID v4）- Toolsnap",
+    "seoDescription": "Toolsnap UUID 生成器支持批量生成 UUID v4，可设置数量、大小写与连字符，并支持复制和下载。所有生成都在浏览器本地完成。",
+    "seoKeywords": "UUID生成器,UUID v4,GUID生成器,批量UUID,在线UUID工具,Toolsnap",
+    "icon": "ID",
+    "enabled": true
+  },
+  {
+    "slug": "hash",
+    "title": "哈希计算",
+    "shortTitle": "哈希",
+    "category": "编码转换",
+    "status": "已上线",
+    "keywords": "hash sha256 sha1 sha512 摘要 校验 文件哈希",
+    "description": "计算文本或文件的 SHA-1、SHA-256、SHA-384、SHA-512，支持十六进制和 Base64。所有处理都在浏览器本地完成。",
+    "seoTitle": "SHA-256 在线哈希计算 - Toolsnap",
+    "seoDescription": "Toolsnap 哈希工具支持文本和文件的 SHA-1、SHA-256、SHA-384、SHA-512 计算，可输出十六进制或 Base64。数据仅在浏览器本地处理。",
+    "seoKeywords": "SHA256,SHA-256,SHA1,SHA512,在线哈希,文件校验,哈希计算,Toolsnap",
+    "icon": "#",
+    "enabled": true
+  },
+  {
+    "slug": "radix",
+    "title": "进制转换",
+    "shortTitle": "进制",
+    "category": "开发工具",
+    "status": "已上线",
+    "keywords": "进制转换 二进制 八进制 十进制 十六进制 hex bin",
+    "description": "在 2–36 进制之间转换非负整数，同时给出二、八、十、十六进制。所有处理都在浏览器本地完成。",
+    "seoTitle": "进制转换在线工具 - Toolsnap",
+    "seoDescription": "Toolsnap 进制转换工具支持 2–36 进制互转，可批量处理多行整数，并显示二进制、八进制、十进制和十六进制。数据仅在浏览器本地处理。",
+    "seoKeywords": "进制转换,二进制转换,十六进制转换,十进制转二进制,在线进制工具,Toolsnap",
+    "icon": "0x",
+    "enabled": true
   }
 ]

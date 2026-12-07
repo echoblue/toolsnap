@@ -1,0 +1,38 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>输入</h2>
+    <div class="toolbar">
+      <button class="primary" id="encodeBtn">编码</button>
+      <button id="decodeBtn">解码</button>
+      <button id="swapBtn">交换</button>
+      <button id="sampleBtn">示例</button>
+      <button id="clearBtn">清空</button>
+      <button id="copyInputBtn">复制输入</button>
+    </div>
+    <div class="subtoolbar">
+      <label>模式
+        <select id="modeSelect">
+          <option value="component">参数 / 文本</option>
+          <option value="uri">完整 URL</option>
+          <option value="form">表单查询参数</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="wrapToggle" checked /> 长行换行</label>
+    </div>
+    <div class="editor"><textarea id="input" spellcheck="false" placeholder="输入文本、查询参数或 URL。"></textarea></div>
+    <div class="panel-footer">
+      <div class="statusline"><span id="state" class="status warn">等待输入</span><span id="copyState" class="status">未复制</span></div>
+      <div class="hint">快捷键：Ctrl/⌘ + Enter 编码，Ctrl/⌘ + Shift + Enter 解码。</div>
+      <div id="errorBox" class="errorbox"></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>输出</h2>
+    <div class="toolbar"><button class="primary" id="copyOutputBtn">复制结果</button><button id="downloadBtn">下载</button></div>
+    <pre id="output" class="viewer">编码或解码结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="stats"><div class="stat"><div class="label">操作</div><div class="value" id="actionStat">-</div></div><div class="stat"><div class="label">输入字符</div><div class="value" id="inputStat">0</div></div><div class="stat"><div class="label">输出字符</div><div class="value" id="outputStat">0</div></div><div class="stat"><div class="label">模式</div><div class="value" id="modeStat">参数</div></div></div>
+      <div class="hint">“参数 / 文本”会编码所有保留字符；“完整 URL”会保留 URL 结构字符；“表单查询参数”会将空格处理为 <code>+</code>。</div>
+    </div>
+  </section>
+</div>

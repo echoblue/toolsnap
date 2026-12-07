@@ -1,0 +1,43 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>输入</h2>
+    <div class="toolbar">
+      <button class="primary" id="convertBtn">转换</button>
+      <button id="sampleBtn">示例</button>
+      <button id="clearBtn">清空</button>
+      <button id="copyInputBtn">复制输入</button>
+    </div>
+    <div class="subtoolbar">
+      <label>源进制
+        <select id="fromBase"></select>
+      </label>
+    </div>
+    <div class="editor"><textarea id="input" spellcheck="false" placeholder="输入一个非负整数。多行时逐行转换。"></textarea></div>
+    <div class="panel-footer">
+      <div class="statusline"><span id="state" class="status warn">等待输入</span><span id="copyState" class="status">未复制</span></div>
+      <div class="hint">支持 2–36 进制。可去掉空格和下划线；匹配源进制时会忽略 0b、0o、0x 前缀。</div>
+      <div id="errorBox" class="errorbox"></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>结果</h2>
+    <div class="toolbar">
+      <button class="primary" id="copyOutputBtn">复制结果</button>
+      <button id="downloadBtn">下载</button>
+    </div>
+    <div class="subtoolbar">
+      <label><input id="upperToggle" type="checkbox" checked /> 字母大写</label>
+      <label><input id="prefixToggle" type="checkbox" /> 加上进制前缀</label>
+    </div>
+    <pre id="output" class="viewer">转换结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="stats">
+        <div class="stat"><div class="label">行数</div><div class="value" id="lineStat">0</div></div>
+        <div class="stat"><div class="label">源进制</div><div class="value" id="fromStat">10</div></div>
+        <div class="stat"><div class="label">十进制</div><div class="value" id="decStat">-</div></div>
+        <div class="stat"><div class="label">本地处理</div><div class="value">是</div></div>
+      </div>
+      <div class="hint">每一行都会给出二进制、八进制、十进制和十六进制。数值使用大整数，不经过浮点。</div>
+    </div>
+  </section>
+</div>

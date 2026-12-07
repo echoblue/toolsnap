@@ -1,0 +1,49 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>输入</h2>
+    <div class="toolbar">
+      <button class="primary" id="hashBtn">计算哈希</button>
+      <button id="sampleBtn">示例</button>
+      <button id="clearBtn">清空</button>
+      <button id="copyInputBtn">复制输入</button>
+    </div>
+    <div class="subtoolbar">
+      <label>算法
+        <select id="algoSelect">
+          <option value="SHA-256" selected>SHA-256</option>
+          <option value="SHA-1">SHA-1</option>
+          <option value="SHA-384">SHA-384</option>
+          <option value="SHA-512">SHA-512</option>
+        </select>
+      </label>
+      <label>输出
+        <select id="formatSelect">
+          <option value="hex">十六进制</option>
+          <option value="HEX">十六进制大写</option>
+          <option value="base64">Base64</option>
+        </select>
+      </label>
+      <label>文件<input id="fileInput" type="file" /></label>
+    </div>
+    <div class="editor"><textarea id="input" spellcheck="false" placeholder="输入文本，或在上方选择文件。文本按 UTF-8 计算。"></textarea></div>
+    <div class="panel-footer">
+      <div class="statusline"><span id="state" class="status warn">等待输入</span><span id="copyState" class="status">未复制</span></div>
+      <div class="hint">选择文件后按文件字节计算，文本框会被忽略。快捷键：Ctrl/⌘ + Enter。</div>
+      <div id="errorBox" class="errorbox"></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>摘要</h2>
+    <div class="toolbar"><button class="primary" id="copyOutputBtn">复制结果</button><button id="downloadBtn">下载</button></div>
+    <pre id="output" class="viewer">哈希结果会显示在这里。</pre>
+    <div class="panel-footer">
+      <div class="stats">
+        <div class="stat"><div class="label">算法</div><div class="value" id="algoStat">SHA-256</div></div>
+        <div class="stat"><div class="label">来源</div><div class="value" id="sourceStat">-</div></div>
+        <div class="stat"><div class="label">字节</div><div class="value" id="bytesStat">0</div></div>
+        <div class="stat"><div class="label">结果长度</div><div class="value" id="lenStat">0</div></div>
+      </div>
+      <div class="hint">结果适合校验文件和文本。不要把哈希当作密码存储方案，这里也不加盐。</div>
+    </div>
+  </section>
+</div>

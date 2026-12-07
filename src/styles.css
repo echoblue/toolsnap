@@ -99,6 +99,7 @@ h1.home-title { margin: 0; font-size: clamp(30px, 5vw, 52px); line-height: 1.08;
 .toolbar, .subtoolbar { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 16px 0; align-items: center; }
 .subtoolbar { padding-top: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--panel-2) 65%, transparent); }
 .subtoolbar label { display: inline-flex; gap: 8px; align-items: center; color: var(--muted); font-size: 13px; }
+.subtoolbar input[type="file"] { max-width: 240px; font-size: 12px; color: var(--muted); }
 .subtoolbar .hint { margin: 0; }
 button, select { padding: 10px 12px; }
 button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }

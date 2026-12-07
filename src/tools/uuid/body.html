@@ -1,0 +1,18 @@
+<div class="tool-layout cols-2">
+  <section class="panel">
+    <h2>生成设置</h2>
+    <div class="toolbar"><button class="primary" id="generateBtn">生成 UUID</button><button id="sampleBtn">重置设置</button><button id="clearBtn">清空结果</button></div>
+    <div class="editor">
+      <div class="field-row two"><label>生成数量<input id="countInput" type="number" min="1" max="1000" value="5" /></label><label>每行数量<input id="perLineInput" type="number" min="1" max="20" value="1" /></label></div>
+      <div class="subtoolbar"><label><input id="uppercaseToggle" type="checkbox" /> 大写字母</label><label><input id="hyphenToggle" type="checkbox" checked /> 保留连字符</label><label><input id="bracesToggle" type="checkbox" /> 加花括号</label></div>
+      <div class="hint">使用浏览器的加密级随机数生成 UUID v4；一次最多生成 1000 个。</div>
+    </div>
+    <div class="panel-footer"><div class="statusline"><span id="state" class="status good">准备就绪</span><span id="copyState" class="status">未复制</span></div><div id="errorBox" class="errorbox"></div></div>
+  </section>
+  <section class="panel">
+    <h2>生成结果</h2>
+    <div class="toolbar"><button class="primary" id="copyBtn">复制结果</button><button id="downloadBtn">下载</button></div>
+    <pre id="output" class="viewer">点击“生成 UUID”创建唯一标识符。</pre>
+    <div class="panel-footer"><div class="stats"><div class="stat"><div class="label">已生成</div><div class="value" id="countStat">0</div></div><div class="stat"><div class="label">版本</div><div class="value">v4</div></div><div class="stat"><div class="label">格式</div><div class="value" id="formatStat">小写</div></div><div class="stat"><div class="label">本地处理</div><div class="value">是</div></div></div><div class="hint">UUID 用于数据库主键、请求追踪和对象标识；请勿将其作为密码或密钥。</div></div>
+  </section>
+</div>
